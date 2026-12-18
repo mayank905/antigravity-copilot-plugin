@@ -1,0 +1,11 @@
+{
+  "catalyst-context": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/catalyst-context.js",
+        "timeout": 15
+      }
+    ]
+  }
+}

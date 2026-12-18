@@ -1,0 +1,16 @@
+{
+  "name": "catalyst-by-zoho",
+  "displayName": "Catalyst by Zoho",
+  "version": "1.0.0",
+  "description": "Catalyst by Zoho full-stack serverless platform: AppSail, serverless functions, datastore, NoSQL, storage, Zia AI, SDKs, and Zoho MCP operations.",
+  "author": {
+    "name": "Catalyst by Zoho",
+    "url": "https://catalyst.zoho.com"
+  },
+  "homepage": "https://catalyst.zoho.com",
+  "suggestedPrompts": [
+    "How do I deploy an AppSail service in Zoho Catalyst?",
+    "Create a serverless function with datastore integration in Catalyst",
+    "Switch my Catalyst MCP data center region to IN"
+  ]
+}

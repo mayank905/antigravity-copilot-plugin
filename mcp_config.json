@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "catalyst-by-zoho": {
+      "url": "https://catalyst.zohomcp.com/mcp/message"
+    }
+  }
+}
